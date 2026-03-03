@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #ff8c00, #ffa500);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* HEADER */
+header {
+    background: #b22222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px 15px 0 0;
+}
+
+/* MENÚ */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    background: #ff4500;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: yellow;
+    color: black;
+}
+
+/* TÍTULOS */
+h1, h2, h3 {
+    color: #b22222;
+    text-align: center;
+}
+
+/* IMÁGENES */
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* TABLA */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th {
+    background: #b22222;
+    color: white;
+}
+
+td, th {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #ffe4b5;
+}
+
+/* FORMULARIO */
+form {
+    width: 60%;
+    margin: auto;
+    text-align: center;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+input[type="submit"] {
+    background: #b22222;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: green;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #b22222;
+    color: white;
+    border-radius: 0 0 15px 15px;
+    margin-top: 20px;
+}
